@@ -41,6 +41,7 @@ I build deep learning models, computer vision systems, and production-ready AI a
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -59,7 +60,7 @@ I build deep learning models, computer vision systems, and production-ready AI a
 - Built a seismic magnitude/risk prediction pipeline using **LightGBM** and **Scikit-Learn**, combining feature engineering, preprocessing pipelines, and gradient-boosted modeling.
 
 ### 😊 FER2013 Facial Recognition & Expression System
-- Trained deep learning models on **FER2013** for facial recognition and expression classification, focusing on preprocessing, augmentation, and evaluation.
+- Trained and experimented with deep learning models on **FER2013** in **Kaggle Notebooks** for facial recognition and expression classification, focusing on preprocessing, augmentation, and evaluation.
 
 ### 🍎 Fruit Classification with MobileNetV2
 - Applied transfer learning with **MobileNetV2** for multi-class fruit classification, balancing accuracy and lightweight inference efficiency.
