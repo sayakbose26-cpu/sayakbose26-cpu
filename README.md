@@ -51,7 +51,7 @@ I build deep learning models, computer vision systems, and production-ready AI a
 
 ## 🚀 Featured Projects
 
-### 🌿 AI Plant Doctor — Plant Disease Detection System
+### 🌿 Phyto AI — Plant Disease Detection System
 - Built a **106-class image classification pipeline** using TensorFlow/Keras and image processing to identify plant diseases from leaf images.
 - Integrated **Flask + MySQL** with automated A4 PDF diagnostic report generation via **ReportLab**.
 
